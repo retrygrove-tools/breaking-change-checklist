@@ -1,0 +1,12 @@
+{
+  "changes": [
+    {
+      "title": "Remove v1",
+      "breaking": true
+    },
+    {
+      "title": "Fix docs",
+      "breaking": false
+    }
+  ]
+}
